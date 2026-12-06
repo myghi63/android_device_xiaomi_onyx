@@ -250,6 +250,9 @@ sys.vendor.shutdown.waittime=500
 # SSR
 ro.vendor.vm.ssr.enable=false
 
+# Touch
+persist.vendor.hostprocess.waterproof=false
+
 # USB
 ro.recovery.usb.adb.pid=D001
 ro.recovery.usb.fastboot.pid=4EE0
